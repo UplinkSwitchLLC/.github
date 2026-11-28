@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 96" width="520" height="96" role="img" aria-label="Mensageiro">
+  <title>Mensageiro</title>
+  <circle cx="22" cy="56" r="8" fill="#8f8df0"/>
+  <text x="44" y="70" font-family="Bricolage Grotesque, ui-sans-serif, system-ui, sans-serif" font-size="64" font-weight="700" letter-spacing="-2.2" fill="#f7f5ef">mensageiro</text>
+  <g fill="none" stroke="#8f8df0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="454,34 474,56 454,78"/>
+    <polyline points="478,34 498,56 478,78"/>
+  </g>
+</svg>
