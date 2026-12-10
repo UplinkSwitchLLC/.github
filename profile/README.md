@@ -72,7 +72,7 @@ A homework helper for college coursework: problems explained step by step, check
 
 <a href="https://mensageiro.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mensageiro/logo-dark.svg"><img src="assets/mensageiro/logo-light.svg" alt="Mensageiro" height="28"></picture></a>
 
-AI attendants on WhatsApp for Brazilian businesses, answering day and night. [mensageiro.ai](https://mensageiro.ai)
+Brazilian Portuguese AI API gateway with Pix top-ups and AI attendants on WhatsApp. [mensageiro.ai](https://mensageiro.ai)
 
 ### Romantical
 
