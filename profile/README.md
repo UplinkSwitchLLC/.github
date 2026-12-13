@@ -62,11 +62,11 @@ AI chat that answers instead of declining, free to start. [unrestrictable.ai](ht
 
 Security-tuned models for authorised pentesting, red teaming, bug bounty and CTF work. [pentestllm.ai](https://pentestllm.ai)
 
-### Nerdly
+### RelayLLM
 
-<a href="https://nerdly.us"><img src="assets/nerdly/logo.svg" alt="Nerdly" height="28"></a>
+<a href="https://relayllm.ai"><img src="assets/relayllm/logo.svg" alt="RelayLLM" height="28"></a>
 
-A homework helper for college coursework: problems explained step by step, checked, or turned into a quiz. [nerdly.us](https://nerdly.us)
+Use coding models with the OpenAI or Anthropic SDK, or request a custom build of a Hugging Face model. [relayllm.ai](https://relayllm.ai)
 
 ### Mensageiro
 
